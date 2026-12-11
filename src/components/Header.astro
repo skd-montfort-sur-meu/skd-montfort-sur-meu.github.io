@@ -4,6 +4,7 @@ const navLinks = [
   { label: 'Accueil', href: `${base}` },
   { label: 'L\'art du Karaté', href: `${base}karate` },
   { label: 'Karaté Santé Seniors', href: `${base}karate-sante-seniors` },
+  { label: 'Self-défense', href: `${base}#self-defense` },
   { label: 'Tarifs', href: `${base}#tarifs` },
   { label: 'Événements', href: `${base}evenements` },
   { label: 'Contact', href: `${base}#contact` },
@@ -27,11 +28,11 @@ const navLinks = [
         </span>
       </a>
       
-      <div class="hidden md:flex items-center gap-8">
+      <div class="hidden xl:flex items-center gap-8">
         {navLinks.map(link => (
           <a 
             href={link.href} 
-            class="text-sm text-gray-600 hover:text-gray-900 transition-colors duration-200"
+            class="text-sm text-gray-600 hover:text-gray-900 transition-colors duration-200 whitespace-nowrap"
           >
             {link.label}
           </a>
@@ -40,7 +41,7 @@ const navLinks = [
 
       <button 
         id="mobile-menu-btn"
-        class="md:hidden text-gray-900 p-2"
+        class="xl:hidden text-gray-900 p-2"
         aria-label="Menu"
       >
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -49,7 +50,7 @@ const navLinks = [
       </button>
     </div>
 
-    <div id="mobile-menu" class="hidden md:hidden pb-4">
+    <div id="mobile-menu" class="hidden xl:hidden pb-4">
       {navLinks.map(link => (
         <a 
           href={link.href} 
