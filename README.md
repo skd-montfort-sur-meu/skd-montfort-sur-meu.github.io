@@ -62,7 +62,7 @@ L'import peut tourner chaque vendredi à 12h et ouvrir une PR quand le calendrie
 castor events:schedule
 ```
 
-La commande copie [`scripts/import-events-pr.sh`](scripts/import-events-pr.sh) dans `~/.local/bin/skd-events-import` et installe un agent launchd (`~/Library/LaunchAgents/fr.skdmontfort.events-import.plist`). À chaque lancement, le script démarre Ollama si besoin, lance l'import dans un worktree séparé à jour de `origin/main` (le checkout de travail n'est pas touché), puis pousse la branche `auto/import-events` et ouvre ou met à jour la PR s'il y a des changements. Une notification macOS signale chaque PR et chaque échec.
+La commande copie [`scripts/import-events-pr.sh`](scripts/import-events-pr.sh) dans `~/.local/bin/skd-events-import` et installe un agent launchd (`~/Library/LaunchAgents/fr.skdmontfort.events-import.plist`). À chaque lancement, le script démarre Ollama si besoin, lance l'import dans un worktree séparé à jour de `origin/main` (le checkout de travail n'est pas touché), puis pousse la branche `auto/import-events` et ouvre ou met à jour la PR s'il y a des changements. Une alerte macOS, qui reste affichée jusqu'à ce qu'on la ferme, signale chaque PR (bouton « Voir la PR ») et chaque échec : GitHub ne notifie pas l'auteur de ses propres PR.
 
 - Logs : `~/Library/Logs/skd-events-import.log`
 - Lancer tout de suite : `launchctl kickstart gui/$(id -u)/fr.skdmontfort.events-import`

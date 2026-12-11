@@ -24,8 +24,23 @@ OLLAMA_URL="${OLLAMA_URL:-http://127.0.0.1:11434}"
 OUTPUT="$(mktemp -t skd-events-import)"
 
 log() { echo "$(date '+%F %T') $*"; }
-notify() { osascript -e "display notification \"$1\" with title \"Import événements SKD\"" >/dev/null 2>&1 || true; }
-fail() { log "ÉCHEC : $*"; notify "Échec : $*"; cleanup; exit 1; }
+# Alerte qui reste à l'écran jusqu'à ce qu'on la ferme (un bandeau de notification passe inaperçu,
+# et GitHub ne notifie pas l'auteur de ses propres PR). Avec une URL, le bouton « Voir la PR » l'ouvre.
+alert() {
+    osascript - "$1" "${2:-}" >/dev/null 2>&1 <<'APPLESCRIPT' || log "alerte impossible à afficher"
+on run argv
+    set msg to item 1 of argv
+    set prUrl to item 2 of argv
+    if prUrl is "" then
+        display alert "Import événements SKD" message msg as critical buttons {"OK"} default button "OK"
+    else
+        set answer to display alert "Import événements SKD" message msg buttons {"Plus tard", "Voir la PR"} default button "Voir la PR"
+        if button returned of answer is "Voir la PR" then open location prUrl
+    end if
+end run
+APPLESCRIPT
+}
+fail() { log "ÉCHEC : $*"; cleanup; alert "Échec : $*. Détails dans ~/Library/Logs/skd-events-import.log"; exit 1; }
 remove_worktree() {
     if [ -d "$WT" ]; then git -C "$REPO" worktree remove --force "$WT" >/dev/null 2>&1; fi
     git -C "$REPO" worktree prune
@@ -96,7 +111,6 @@ else
         --title "Import des événements du $(date +%d/%m/%Y)" --body "$body") || fail "création de la PR"
     log "PR créée : $pr"
 fi
-notify "Nouveaux changements : $pr"
-
 cleanup
 log "fin"
+alert "Nouveaux événements à relire. $summary" "$pr"
