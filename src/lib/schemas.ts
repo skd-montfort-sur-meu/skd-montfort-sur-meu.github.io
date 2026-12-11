@@ -56,6 +56,16 @@ export const clubScheduleSchema = z.object({
     .min(1),
 });
 
+export const clubSelfDefenseSchema = z.object({
+  eyebrow: required,
+  titlePrefix: required,
+  titleHighlight: required,
+  text: required,
+  day: required,
+  location: required,
+  audience: required,
+});
+
 export const clubPricesSchema = z.object({
   prices: z
     .array(z.object({ category: required, price: z.number().int().min(0), description: richtext }))
