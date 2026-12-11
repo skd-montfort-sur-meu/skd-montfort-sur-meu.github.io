@@ -90,7 +90,8 @@
             "date": "2026-10-03",
             "icon": "lucide:trophy",
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/animation-dep-poussins-kata/",
-            "location": "Salle Vitalia, AVENUE DU GENERAL DE GAULLE, 35530 NOYAL-SUR-VILAINE"
+            "location": "Salle Vitalia, AVENUE DU GENERAL DE GAULLE, 35530 NOYAL-SUR-VILAINE",
+            "address": "AVENUE DU GENERAL DE GAULLE 35530 NOYAL-SUR-VILAINE"
         },
         {
             "category": "competition",
@@ -98,7 +99,8 @@
             "date": "2026-10-03",
             "icon": "lucide:trophy",
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/championnat-dep-minimes-kumite/",
-            "location": "Salle Vitalia, AVENUE DU GENERAL DE GAULLE, 35530 NOYAL-SUR-VILAINE"
+            "location": "Salle Vitalia, AVENUE DU GENERAL DE GAULLE, 35530 NOYAL-SUR-VILAINE",
+            "address": "AVENUE DU GENERAL DE GAULLE 35530 NOYAL-SUR-VILAINE"
         },
         {
             "category": "competition",
@@ -106,7 +108,8 @@
             "date": "2026-10-03",
             "icon": "lucide:trophy",
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/championnat-dep-minimes-kata/",
-            "location": "Salle Vitalia, AVENUE DU GENERAL DE GAULLE, 35530 NOYAL-SUR-VILAINE"
+            "location": "Salle Vitalia, AVENUE DU GENERAL DE GAULLE, 35530 NOYAL-SUR-VILAINE",
+            "address": "AVENUE DU GENERAL DE GAULLE 35530 NOYAL-SUR-VILAINE"
         },
         {
             "category": "competition",
@@ -262,7 +265,8 @@
             "icon": "lucide:calendar-days",
             "location": "RENNES - CDOS (35)",
             "address": "Maison Départementale des Sport, 13 bis Avenue de Cucillé 35000 Rennes",
-            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/assemblee-generale-ordinaire-3/"
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/assemblee-generale-ordinaire-3/",
+            "time": "10h - 12h"
         },
         {
             "category": "competition",
@@ -274,11 +278,50 @@
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/challenge-berger-2/"
         },
         {
+            "category": "stage",
+            "title": "Stage départemental arbitrage Saint-Méloir des Ondes",
+            "date": "2027-01-10",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-departemental-arbitrage-2/",
+            "location": "SAINT MELOIR DES ONDES",
+            "address": "RUE DE LA VALLEE VERTE 35350 SAINT-MELOIR-DES-ONDES"
+        },
+        {
+            "category": "stage",
+            "title": "Stage yoseikan budo les ateliers",
+            "date": "2027-01-16",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-yoseikan-budo-3/",
+            "location": "Les Ateliers",
+            "address": "9 RUE DES FRERES DEVERIA 35300 FOUGERES"
+        },
+        {
             "category": "grade",
             "title": "Examen de grades – Janvier 2027",
             "date": "2027-01-17",
             "icon": "lucide:badge-check",
-            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/examen-grades-cdk-35-janv-2027/"
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/examen-grades-cdk-35-janv-2027/",
+            "location": "Complexe sportif Thorigné",
+            "address": "16 RUE DES LONGRAIS 35235 THORIGNE-FOUILLARD"
+        },
+        {
+            "category": "stage",
+            "title": "Stage kobudo complexe sportif thorigné",
+            "date": "2027-01-24",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-kobudo-5/",
+            "location": "Complexe sportif Thorigné",
+            "address": "16 RUE DES LONGRAIS 35235 THORIGNE-FOUILLARD"
+        },
+        {
+            "category": "competition",
+            "title": "Coupe régionale inter-disciplines dojo regional rennes",
+            "date": "2027-01-30",
+            "icon": "lucide:trophy",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/coupe-regionale-inter-disciplines/",
+            "time": "9h",
+            "location": "DOJO REGIONAL RENNES",
+            "address": "1 ALLEE PIERRE DE COUBERTIN 35200 RENNES"
         }
     ],
     "blocks": [
