@@ -2,13 +2,13 @@
   "teachers": [
     {
       "name": "Pierrick Lemou",
-      "grade": "5ème Dan Karaté BPJEPS",
+      "grade": "6ème Dan Karaté BPJEPS",
       "description": "Fondateur et responsable pédagogique du club",
       "photo": "/images/teachers/pierrick-lemou.jpeg"
     },
     {
       "name": "Frédéric Gelin",
-      "grade": "3ème Dan Karaté BPJEPS, 1er Dan Judo",
+      "grade": "4ème Dan Karaté BPJEPS, 1er Dan Judo",
       "description": "Enseignant",
       "photo": "/images/teachers/frederic-gelin.jpeg"
     },

@@ -117,6 +117,19 @@ collections:
               - { label: "Horaires", name: "time", widget: "string" }
               - { label: "Public concerné", name: "audience", widget: "string" }
 
+      - name: "self-defense"
+        label: "Self-défense"
+        file: "src/content/config/club-self-defense.json"
+        format: "json"
+        fields:
+          - { label: "Sur-titre", name: "eyebrow", widget: "string" }
+          - { label: "Titre — début", name: "titlePrefix", widget: "string" }
+          - { label: "Titre — surligné", name: "titleHighlight", widget: "string" }
+          - { label: "Texte", name: "text", widget: "text" }
+          - { label: "Jour", name: "day", widget: "string" }
+          - { label: "Lieu", name: "location", widget: "string" }
+          - { label: "Public", name: "audience", widget: "string" }
+
       - name: "tarifs"
         label: "Tarifs"
         file: "src/content/config/club-prices.json"

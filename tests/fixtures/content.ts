@@ -31,6 +31,16 @@ export const clubScheduleFixture = {
   schedule: [{ day: 'Lundi' as const, time: '18h00 - 19h00', audience: 'Adultes' }],
 };
 
+export const clubSelfDefenseFixture = {
+  eyebrow: 'Sur-titre test',
+  titlePrefix: 'Cours de ',
+  titleHighlight: 'test',
+  text: 'Texte test.',
+  day: 'Lundi',
+  location: 'Dojo test',
+  audience: 'Tous',
+};
+
 export const clubPricesFixture = {
   prices: [{ category: 'Adulte', price: 100, description: 'Tarif test' }],
   membership: { price: 50, description: 'Licence test' },
