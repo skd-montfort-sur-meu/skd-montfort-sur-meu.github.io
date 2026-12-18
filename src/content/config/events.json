@@ -85,7 +85,7 @@
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/coupe-dep-pupilles-kumite/"
         },
         {
-            "category": "competition",
+            "category": "stage",
             "title": "Animation départementale Poussins – Kata",
             "date": "2026-10-03",
             "icon": "lucide:trophy",
@@ -239,6 +239,14 @@
             "location": "GUICHEN (35)",
             "address": "AVENUE CHARLES DE GAULLE 35580 GUICHEN",
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-kobudo-4/"
+        },
+        {
+            "category": "stage",
+            "title": "Formation JAF – BFA – BFI 2027",
+            "date": "2026-11-28",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/formation-afa-daf-dif-2027/",
+            "location": "Stade Salvador Allande, 3 Place Salvador Allande, 35136 SAINT-JACQUES-DE-LA-LANDE"
         },
         {
             "category": "stage",
