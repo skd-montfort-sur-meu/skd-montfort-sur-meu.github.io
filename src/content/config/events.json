@@ -85,7 +85,7 @@
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/coupe-dep-pupilles-kumite/"
         },
         {
-            "category": "stage",
+            "category": "competition",
             "title": "Animation départementale Poussins – Kata",
             "date": "2026-10-03",
             "icon": "lucide:trophy",
@@ -246,7 +246,8 @@
             "date": "2026-11-28",
             "icon": "lucide:users",
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/formation-afa-daf-dif-2027/",
-            "location": "Stade Salvador Allande, 3 Place Salvador Allande, 35136 SAINT-JACQUES-DE-LA-LANDE"
+            "location": "Stade Salvador Allande, 3 Place Salvador Allande, 35136 SAINT-JACQUES-DE-LA-LANDE",
+            "time": "au 16 mai 2027"
         },
         {
             "category": "stage",
@@ -284,6 +285,14 @@
             "location": "FOUGERES (35)",
             "address": "A CONFIRMER 35300 FOUGERES",
             "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/challenge-berger-2/"
+        },
+        {
+            "category": "stage",
+            "title": "Stage départemental self-defense",
+            "date": "2027-01-09",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-departemental-self-defense/",
+            "location": "Salle Omnisports, 7 AVENUE JULES FERRY, 35340 LIFFRE"
         },
         {
             "category": "stage",
@@ -330,6 +339,82 @@
             "time": "9h",
             "location": "DOJO REGIONAL RENNES",
             "address": "1 ALLEE PIERRE DE COUBERTIN 35200 RENNES"
+        },
+        {
+            "category": "stage",
+            "title": "Stage départemental information grade dol-de-bretagne (35)",
+            "date": "2027-02-07",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-dep-information-grade/",
+            "location": "DOL-DE-BRETAGNE (35), BOULEVARD DE NORMANDIE, 35120 DOL-DE-BRETAGNE"
+        },
+        {
+            "category": "competition",
+            "title": "Coupe départementale combinée vétérans",
+            "date": "2027-02-14",
+            "icon": "lucide:trophy",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/coupe-dep-combinee-veterans/"
+        },
+        {
+            "category": "stage",
+            "title": "Stage départemental kata bruz (35)",
+            "date": "2027-02-27",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-departemental-kata/",
+            "location": "BRUZ (35), RUE PIERRE DE COUBERTIN, 35170 BRUZ"
+        },
+        {
+            "category": "stage",
+            "title": "Stage départemental karate contact",
+            "date": "2027-03-14",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-departemental-karate-contact/"
+        },
+        {
+            "category": "stage",
+            "title": "Stage départemental kobudo combourg (35)",
+            "date": "2027-03-21",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-departemental-kobudo-4/",
+            "location": "COMBOURG (35), AVENUE DE WALDMUNCHEN, 35270 COMBOURG"
+        },
+        {
+            "category": "competition",
+            "title": "Open des jeunes kata",
+            "date": "2027-04-03",
+            "icon": "lucide:trophy",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/open-des-jeunes-kata/"
+        },
+        {
+            "category": "competition",
+            "title": "Open des jeunes combat",
+            "date": "2027-04-03",
+            "icon": "lucide:trophy",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/open-des-jeunes-combat/"
+        },
+        {
+            "category": "stage",
+            "title": "Stage départemental information grade saint jouan des guerets (35)",
+            "date": "2027-04-04",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-departemental-information-grade/",
+            "location": "SAINT JOUAN DES GUERETS (35), RUE DE LA CROIX AUX MERLES, 35430 SAINT-JOUAN-DES-GUERETS"
+        },
+        {
+            "category": "stage",
+            "title": "Stage Lionel Froidure dojo régional rennes",
+            "date": "2027-04-11",
+            "icon": "lucide:users",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/stage-lionel-froidure/",
+            "location": "DOJO REGIONAL RENNES, 1 ALLEE PIERRE DE COUBERTIN, 35200 RENNES"
+        },
+        {
+            "category": "grade",
+            "title": "Examen grades cdk 35 – mai 2027",
+            "date": "2027-05-30",
+            "icon": "lucide:badge-check",
+            "sourceUrl": "https://sites.ffkarate.fr/illeetvilaine/event/examen-grades-cdk-35-mai-2027/",
+            "location": "Complexe sportif Thorigné, 16 RUE DES LONGRAIS, 35235 THORIGNE-FOUILLARD"
         }
     ],
     "blocks": [
